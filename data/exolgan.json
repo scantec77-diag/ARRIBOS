@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-11-30T09:22:28.263757+00:00",
+  "updated_at": "2026-11-30T22:44:24.449180+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
-    {
-      "name": "ONE PARANA",
-      "eta": "2026-11-16T04:10",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "MSC LETICIA X",
-      "eta": "2026-11-18T03:00",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "LE HAVRE EXPRESS",
-      "eta": "2026-11-19T00:30",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "MSC JEONGMIN",
-      "eta": "2026-11-21T01:00",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
     {
       "name": "PARANA EXPRESS",
       "eta": "2026-11-22T05:00",
@@ -48,13 +24,7 @@
     {
       "name": "ONE AMAZON",
       "eta": "2026-11-28T13:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "MSC RIKKU",
-      "eta": "2026-11-30T10:00",
-      "status": "EN VIAJE",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
@@ -70,6 +40,12 @@
       "terminal": "EXOLGAN"
     },
     {
+      "name": "MSC RIKKU",
+      "eta": "2026-12-03T07:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "MSC MIGSAN",
       "eta": "2026-12-03T20:00",
       "status": "EN VIAJE",
@@ -78,6 +54,12 @@
     {
       "name": "LE HAVRE",
       "eta": "2026-12-05T10:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "LAEM CHABANG EXPRESS",
+      "eta": "2026-12-08T05:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -106,15 +88,15 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "ONE MAGDALENA",
-      "eta": "2026-12-15T20:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
       "name": "MSC LICIA X",
       "eta": "2026-12-18T07:00",
       "status": "CANCELADO",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "ONE MAGDALENA",
+      "eta": "2026-12-20T20:00",
+      "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
@@ -126,6 +108,12 @@
     {
       "name": "CAPE ARTEMISIO",
       "eta": "2026-12-22T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "CAPE KORTIA",
+      "eta": "2026-12-26T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -1305,6 +1293,63 @@
       "type": "eta",
       "before": "2026-12-08T20:00",
       "after": "2026-12-09T22:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "ONE AMAZON",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "MSC RIKKU",
+      "type": "eta",
+      "before": "2026-11-30T10:00",
+      "after": "2026-12-03T07:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "LAEM CHABANG EXPRESS",
+      "type": "nuevo",
+      "eta": "2026-12-08T05:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "ONE MAGDALENA",
+      "type": "eta",
+      "before": "2026-12-15T20:00",
+      "after": "2026-12-20T20:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "nuevo",
+      "eta": "2026-12-26T07:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "ONE PARANA",
+      "type": "ausente_de_lista",
+      "before": "2026-11-16T04:10"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "MSC LETICIA X",
+      "type": "ausente_de_lista",
+      "before": "2026-11-18T03:00"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "LE HAVRE EXPRESS",
+      "type": "ausente_de_lista",
+      "before": "2026-11-19T00:30"
+    },
+    {
+      "at": "2026-11-30T22:44:24.449180+00:00",
+      "ship": "MSC JEONGMIN",
+      "type": "ausente_de_lista",
+      "before": "2026-11-21T01:00"
     }
   ]
 }
