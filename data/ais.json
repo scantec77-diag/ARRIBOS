@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-11-30T22:46:59.000942+00:00",
+  "updated_at": "2026-12-01T11:16:36.877628+00:00",
   "source": "AISStream",
   "area": "Dock Sud / Río de la Plata",
   "timezone": "America/Argentina/Buenos_Aires",
   "window_seconds": 120,
   "max_total_seconds": 170,
-  "attempts_made": 4,
+  "attempts_made": 2,
   "max_retries": 3,
   "last_error": "TimeoutError: timed out during opening handshake",
   "message_count": 0,
