@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-01T11:13:46.126869+00:00",
+  "updated_at": "2026-12-02T09:01:51.251241+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
@@ -35,7 +35,7 @@
     },
     {
       "name": "MSC UNIFIC VI",
-      "eta": "2026-12-02T21:00",
+      "eta": "2026-12-03T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -47,37 +47,37 @@
     },
     {
       "name": "MSC MIGSAN",
-      "eta": "2026-12-03T20:00",
+      "eta": "2026-12-05T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "LE HAVRE",
-      "eta": "2026-12-05T10:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "LAEM CHABANG EXPRESS",
-      "eta": "2026-12-08T05:00",
+      "eta": "2026-12-07T05:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "SAO PAULO EXPRESS",
-      "eta": "2026-12-09T22:00",
+      "eta": "2026-12-08T15:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "LAEM CHABANG EXPRESS",
+      "eta": "2026-12-10T12:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC DOMITILLE",
-      "eta": "2026-12-10T14:00",
+      "eta": "2026-12-12T05:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "GSL NINGBO",
-      "eta": "2026-12-11T07:00",
+      "eta": "2026-12-13T11:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -100,20 +100,20 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "XIAMEN EXPRESS",
-      "eta": "2026-12-21T07:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
       "name": "CAPE ARTEMISIO",
       "eta": "2026-12-22T20:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
+      "name": "XIAMEN EXPRESS",
+      "eta": "2026-12-25T19:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "CAPE KORTIA",
-      "eta": "2026-12-26T07:00",
+      "eta": "2026-12-27T05:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -1350,6 +1350,69 @@
       "ship": "MSC JEONGMIN",
       "type": "ausente_de_lista",
       "before": "2026-11-21T01:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "MSC UNIFIC VI",
+      "type": "eta",
+      "before": "2026-12-02T21:00",
+      "after": "2026-12-03T00:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "MSC MIGSAN",
+      "type": "eta",
+      "before": "2026-12-03T20:00",
+      "after": "2026-12-05T00:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "LE HAVRE",
+      "type": "eta",
+      "before": "2026-12-05T10:00",
+      "after": "2026-12-07T05:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "LAEM CHABANG EXPRESS",
+      "type": "eta",
+      "before": "2026-12-08T05:00",
+      "after": "2026-12-10T12:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "SAO PAULO EXPRESS",
+      "type": "eta",
+      "before": "2026-12-09T22:00",
+      "after": "2026-12-08T15:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "MSC DOMITILLE",
+      "type": "eta",
+      "before": "2026-12-10T14:00",
+      "after": "2026-12-12T05:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "GSL NINGBO",
+      "type": "eta",
+      "before": "2026-12-11T07:00",
+      "after": "2026-12-13T11:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "XIAMEN EXPRESS",
+      "type": "eta",
+      "before": "2026-12-21T07:00",
+      "after": "2026-12-25T19:00"
+    },
+    {
+      "at": "2026-12-02T09:01:51.251241+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "eta",
+      "before": "2026-12-26T07:00",
+      "after": "2026-12-27T05:00"
     }
   ]
 }
