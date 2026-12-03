@@ -1,14 +1,8 @@
 {
-  "updated_at": "2026-12-02T09:01:51.251241+00:00",
+  "updated_at": "2026-12-03T11:16:22.380100+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
-    {
-      "name": "PARANA EXPRESS",
-      "eta": "2026-11-22T05:00",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
     {
       "name": "MSC CASSANDRE",
       "eta": "2026-11-26T01:00",
@@ -30,7 +24,7 @@
     {
       "name": "MSC AINO",
       "eta": "2026-12-01T23:00",
-      "status": "EN VIAJE",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
@@ -1413,6 +1407,19 @@
       "type": "eta",
       "before": "2026-12-26T07:00",
       "after": "2026-12-27T05:00"
+    },
+    {
+      "at": "2026-12-03T11:16:22.380100+00:00",
+      "ship": "MSC AINO",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-03T11:16:22.380100+00:00",
+      "ship": "PARANA EXPRESS",
+      "type": "ausente_de_lista",
+      "before": "2026-11-22T05:00"
     }
   ]
 }
