@@ -1,11 +1,11 @@
 {
-  "updated_at": "2026-12-03T11:18:54.752851+00:00",
+  "updated_at": "2026-12-04T23:12:53.680777+00:00",
   "source": "AISStream",
   "area": "Dock Sud / Río de la Plata",
   "timezone": "America/Argentina/Buenos_Aires",
   "window_seconds": 120,
   "max_total_seconds": 170,
-  "attempts_made": 4,
+  "attempts_made": 2,
   "max_retries": 3,
   "last_error": "TimeoutError: timed out during opening handshake",
   "message_count": 0,
@@ -51,7 +51,7 @@
     {
       "schedule_name": "MSC AINO",
       "schedule_status": "ARRIBADO",
-      "eta": "2026-12-01T23:00",
+      "eta": "2026-12-01T20:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -62,7 +62,7 @@
     {
       "schedule_name": "MSC UNIFIC VI",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-03T00:00",
+      "eta": "2026-12-03T12:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -73,7 +73,7 @@
     {
       "schedule_name": "MSC RIKKU",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-03T07:00",
+      "eta": "2026-12-04T08:00",
       "mmsi": "255803450",
       "imo": "9393319",
       "identity_status": "mmsi_known",
@@ -84,7 +84,7 @@
     {
       "schedule_name": "MSC MIGSAN",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-05T00:00",
+      "eta": "2026-12-06T05:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -95,7 +95,7 @@
     {
       "schedule_name": "LE HAVRE",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-07T05:00",
+      "eta": "2026-12-07T18:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -106,18 +106,7 @@
     {
       "schedule_name": "SAO PAULO EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-08T15:00",
-      "mmsi": "",
-      "imo": "",
-      "identity_status": "mmsi_pending",
-      "position_status": "unavailable",
-      "position_age_seconds": null,
-      "position": null
-    },
-    {
-      "schedule_name": "LAEM CHABANG EXPRESS",
-      "schedule_status": "EN VIAJE",
-      "eta": "2026-12-10T12:00",
+      "eta": "2026-12-09T09:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -128,7 +117,18 @@
     {
       "schedule_name": "MSC DOMITILLE",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-12T05:00",
+      "eta": "2026-12-11T05:00",
+      "mmsi": "",
+      "imo": "",
+      "identity_status": "mmsi_pending",
+      "position_status": "unavailable",
+      "position_age_seconds": null,
+      "position": null
+    },
+    {
+      "schedule_name": "LAEM CHABANG EXPRESS",
+      "schedule_status": "EN VIAJE",
+      "eta": "2026-12-12T21:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -139,7 +139,7 @@
     {
       "schedule_name": "GSL NINGBO",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-13T11:00",
+      "eta": "2026-12-14T07:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -150,7 +150,18 @@
     {
       "schedule_name": "SANTA CATARINA EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-15T20:00",
+      "eta": "2026-12-15T19:00",
+      "mmsi": "",
+      "imo": "",
+      "identity_status": "mmsi_pending",
+      "position_status": "unavailable",
+      "position_age_seconds": null,
+      "position": null
+    },
+    {
+      "schedule_name": "MSC DAKAR X",
+      "schedule_status": "EN VIAJE",
+      "eta": "2026-12-17T20:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -161,18 +172,7 @@
     {
       "schedule_name": "ONE MAGDALENA",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-20T20:00",
-      "mmsi": "",
-      "imo": "",
-      "identity_status": "mmsi_pending",
-      "position_status": "unavailable",
-      "position_age_seconds": null,
-      "position": null
-    },
-    {
-      "schedule_name": "CAPE ARTEMISIO",
-      "schedule_status": "EN VIAJE",
-      "eta": "2026-12-22T20:00",
+      "eta": "2026-12-20T12:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -183,7 +183,7 @@
     {
       "schedule_name": "XIAMEN EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-25T19:00",
+      "eta": "2026-12-23T07:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -194,7 +194,18 @@
     {
       "schedule_name": "CAPE KORTIA",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-27T05:00",
+      "eta": "2026-12-26T07:00",
+      "mmsi": "",
+      "imo": "",
+      "identity_status": "mmsi_pending",
+      "position_status": "unavailable",
+      "position_age_seconds": null,
+      "position": null
+    },
+    {
+      "schedule_name": "CAPE ARTEMISIO",
+      "schedule_status": "EN VIAJE",
+      "eta": "2026-12-30T08:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
