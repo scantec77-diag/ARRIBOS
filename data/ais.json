@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-06T10:46:22.634480+00:00",
+  "updated_at": "2026-12-07T09:01:40.475605+00:00",
   "source": "AISStream",
   "area": "Dock Sud / Río de la Plata",
   "timezone": "America/Argentina/Buenos_Aires",
@@ -7,13 +7,10 @@
   "max_total_seconds": 170,
   "attempts_made": 2,
   "max_retries": 3,
-  "last_error": "AIS recibió posiciones, pero ninguna coincidió con la lista activa de Exolgan.",
-  "message_count": 5,
-  "messages": {
-    "PositionReport": 4,
-    "StandardClassBPositionReport": 1
-  },
-  "region_vessels_in_window": 5,
+  "last_error": "TimeoutError: timed out during opening handshake",
+  "message_count": 0,
+  "messages": {},
+  "region_vessels_in_window": 0,
   "unique_mmsi_in_window": 0,
   "coverage_confirmed": false,
   "vessels": [],
