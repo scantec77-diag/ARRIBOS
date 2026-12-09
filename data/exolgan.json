@@ -1,18 +1,12 @@
 {
-  "updated_at": "2026-12-09T04:21:02.978399+00:00",
+  "updated_at": "2026-12-09T18:04:08.518933+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
     {
-      "name": "MSC CASSANDRE",
-      "eta": "2026-11-26T01:00",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "COSTA RICA EXPRESS",
-      "eta": "2026-11-27T02:00",
-      "status": "ARRIBADO",
+      "name": "MARIANETTA",
+      "eta": "2026-01-16T00:00",
+      "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
@@ -29,61 +23,67 @@
     },
     {
       "name": "MSC UNIFIC VI",
-      "eta": "2026-12-03T12:00",
-      "status": "EN VIAJE",
+      "eta": "2026-12-03T22:00",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC RIKKU",
-      "eta": "2026-12-04T08:00",
-      "status": "EN VIAJE",
+      "eta": "2026-12-04T23:00",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC MIGSAN",
-      "eta": "2026-12-06T05:00",
+      "eta": "2026-12-06T19:00",
+      "status": "ARRIBADO",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "MSC DOMITILLE",
+      "eta": "2026-12-08T04:00",
+      "status": "ARRIBADO",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "SAO PAULO EXPRESS",
+      "eta": "2026-12-08T09:00",
+      "status": "ARRIBADO",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "JAZAN",
+      "eta": "2026-12-11T02:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "LE HAVRE",
-      "eta": "2026-12-07T18:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "SAO PAULO EXPRESS",
-      "eta": "2026-12-09T09:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "MSC DOMITILLE",
-      "eta": "2026-12-11T05:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "LAEM CHABANG EXPRESS",
-      "eta": "2026-12-12T21:00",
+      "eta": "2026-12-11T02:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "GSL NINGBO",
-      "eta": "2026-12-14T07:00",
+      "eta": "2026-12-12T21:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "LAEM CHABANG EXPRESS",
+      "eta": "2026-12-14T11:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "SANTA CATARINA EXPRESS",
-      "eta": "2026-12-15T19:00",
+      "eta": "2026-12-16T10:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC DAKAR X",
-      "eta": "2026-12-17T20:00",
+      "eta": "2026-12-17T19:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -94,32 +94,56 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "ONE MAGDALENA",
-      "eta": "2026-12-20T12:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
       "name": "XIAMEN EXPRESS",
       "eta": "2026-12-23T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
+      "name": "ONE MAGDALENA",
+      "eta": "2026-12-25T23:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "CAPE KORTIA",
-      "eta": "2026-12-26T07:00",
+      "eta": "2026-12-27T16:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "CAPE ARTEMISIO",
-      "eta": "2026-12-30T08:00",
+      "eta": "2027-01-01T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "BREMERHAVEN EXPRESS",
+      "eta": "2027-01-04T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC RAYSHMI",
-      "eta": "2027-01-02T07:00",
+      "eta": "2027-01-08T07:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "MSC SHREYA B",
+      "eta": "2027-01-13T07:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "MSC SHUBA B",
+      "eta": "2027-01-19T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "MSC SAMIA",
+      "eta": "2027-01-22T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     }
@@ -1530,6 +1554,187 @@
       "type": "eta",
       "before": "2026-12-22T20:00",
       "after": "2026-12-30T08:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC UNIFIC VI",
+      "type": "eta",
+      "before": "2026-12-03T12:00",
+      "after": "2026-12-03T22:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC UNIFIC VI",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC RIKKU",
+      "type": "eta",
+      "before": "2026-12-04T08:00",
+      "after": "2026-12-04T23:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC RIKKU",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC MIGSAN",
+      "type": "eta",
+      "before": "2026-12-06T05:00",
+      "after": "2026-12-06T19:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC MIGSAN",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC DOMITILLE",
+      "type": "eta",
+      "before": "2026-12-11T05:00",
+      "after": "2026-12-08T04:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC DOMITILLE",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "SAO PAULO EXPRESS",
+      "type": "eta",
+      "before": "2026-12-09T09:00",
+      "after": "2026-12-08T09:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "SAO PAULO EXPRESS",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "JAZAN",
+      "type": "nuevo",
+      "eta": "2026-12-11T02:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "LE HAVRE",
+      "type": "eta",
+      "before": "2026-12-07T18:00",
+      "after": "2026-12-11T02:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "GSL NINGBO",
+      "type": "eta",
+      "before": "2026-12-14T07:00",
+      "after": "2026-12-12T21:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "LAEM CHABANG EXPRESS",
+      "type": "eta",
+      "before": "2026-12-12T21:00",
+      "after": "2026-12-14T11:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "SANTA CATARINA EXPRESS",
+      "type": "eta",
+      "before": "2026-12-15T19:00",
+      "after": "2026-12-16T10:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC DAKAR X",
+      "type": "eta",
+      "before": "2026-12-17T20:00",
+      "after": "2026-12-17T19:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "ONE MAGDALENA",
+      "type": "eta",
+      "before": "2026-12-20T12:00",
+      "after": "2026-12-25T23:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "eta",
+      "before": "2026-12-26T07:00",
+      "after": "2026-12-27T16:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "CAPE ARTEMISIO",
+      "type": "eta",
+      "before": "2026-12-30T08:00",
+      "after": "2027-01-01T20:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "BREMERHAVEN EXPRESS",
+      "type": "nuevo",
+      "eta": "2027-01-04T07:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC RAYSHMI",
+      "type": "eta",
+      "before": "2027-01-02T07:00",
+      "after": "2027-01-08T07:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC SHREYA B",
+      "type": "nuevo",
+      "eta": "2027-01-13T07:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC SHUBA B",
+      "type": "nuevo",
+      "eta": "2027-01-19T20:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC SAMIA",
+      "type": "nuevo",
+      "eta": "2027-01-22T07:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MARIANETTA",
+      "type": "nuevo",
+      "eta": "2026-01-16T00:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "MSC CASSANDRE",
+      "type": "ausente_de_lista",
+      "before": "2026-11-26T01:00"
+    },
+    {
+      "at": "2026-12-09T18:04:08.518933+00:00",
+      "ship": "COSTA RICA EXPRESS",
+      "type": "ausente_de_lista",
+      "before": "2026-11-27T02:00"
     }
   ]
 }
