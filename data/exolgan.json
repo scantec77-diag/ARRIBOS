@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:10:41.450975+00:00",
+  "updated_at": "2026-12-16T17:08:26.133601+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
@@ -41,14 +41,8 @@
     },
     {
       "name": "GSL NINGBO",
-      "eta": "2026-12-15T11:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "SANTA CATARINA EXPRESS",
-      "eta": "2026-12-18T06:00",
-      "status": "EN VIAJE",
+      "eta": "2026-12-15T12:00",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
@@ -58,20 +52,26 @@
       "terminal": "EXOLGAN"
     },
     {
+      "name": "SANTA CATARINA EXPRESS",
+      "eta": "2026-12-18T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "MSC DAKAR X",
-      "eta": "2026-12-20T11:00",
+      "eta": "2026-12-21T01:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "XIAMEN EXPRESS",
-      "eta": "2026-12-21T20:00",
+      "eta": "2026-12-22T09:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "ONE MAGDALENA",
-      "eta": "2026-12-23T10:00",
+      "eta": "2026-12-23T15:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -83,13 +83,13 @@
     },
     {
       "name": "CAPE PIONEER",
-      "eta": "2026-12-30T20:00",
+      "eta": "2026-12-30T19:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "CAPE ARTEMISIO",
-      "eta": "2027-01-02T20:00",
+      "eta": "2027-01-02T17:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -124,14 +124,14 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "MSC SHUBA B",
-      "eta": "2027-01-19T20:00",
+      "name": "MSC SAMIA",
+      "eta": "2027-01-22T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
-      "name": "MSC SAMIA",
-      "eta": "2027-01-22T07:00",
+      "name": "MSC SHUBA B",
+      "eta": "2027-01-26T20:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     }
@@ -1976,6 +1976,69 @@
       "type": "eta",
       "before": "2026-12-15T05:00",
       "after": "2026-12-15T11:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "GSL NINGBO",
+      "type": "eta",
+      "before": "2026-12-15T11:00",
+      "after": "2026-12-15T12:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "GSL NINGBO",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "SANTA CATARINA EXPRESS",
+      "type": "eta",
+      "before": "2026-12-18T06:00",
+      "after": "2026-12-18T20:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "MSC DAKAR X",
+      "type": "eta",
+      "before": "2026-12-20T11:00",
+      "after": "2026-12-21T01:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "XIAMEN EXPRESS",
+      "type": "eta",
+      "before": "2026-12-21T20:00",
+      "after": "2026-12-22T09:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "ONE MAGDALENA",
+      "type": "eta",
+      "before": "2026-12-23T10:00",
+      "after": "2026-12-23T15:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "CAPE PIONEER",
+      "type": "eta",
+      "before": "2026-12-30T20:00",
+      "after": "2026-12-30T19:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "CAPE ARTEMISIO",
+      "type": "eta",
+      "before": "2027-01-02T20:00",
+      "after": "2027-01-02T17:00"
+    },
+    {
+      "at": "2026-12-16T17:08:26.133601+00:00",
+      "ship": "MSC SHUBA B",
+      "type": "eta",
+      "before": "2027-01-19T20:00",
+      "after": "2027-01-26T20:00"
     }
   ]
 }
