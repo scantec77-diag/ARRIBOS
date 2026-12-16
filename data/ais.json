@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-16T06:13:34.950749+00:00",
+  "updated_at": "2026-12-16T23:28:03.852464+00:00",
   "source": "AISStream",
   "area": "Dock Sud / Río de la Plata",
   "timezone": "America/Argentina/Buenos_Aires",
@@ -8,11 +8,9 @@
   "attempts_made": 2,
   "max_retries": 3,
   "last_error": "No se recibieron posiciones AIS durante la captura.",
-  "message_count": 4,
-  "messages": {
-    "PositionReport": 4
-  },
-  "region_vessels_in_window": 4,
+  "message_count": 0,
+  "messages": {},
+  "region_vessels_in_window": 0,
   "unique_mmsi_in_window": 0,
   "coverage_confirmed": false,
   "vessels": [],
@@ -85,8 +83,8 @@
     },
     {
       "schedule_name": "GSL NINGBO",
-      "schedule_status": "EN VIAJE",
-      "eta": "2026-12-15T11:00",
+      "schedule_status": "ARRIBADO",
+      "eta": "2026-12-15T12:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -97,7 +95,7 @@
     {
       "schedule_name": "SANTA CATARINA EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-18T06:00",
+      "eta": "2026-12-18T20:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -108,7 +106,7 @@
     {
       "schedule_name": "MSC DAKAR X",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-20T11:00",
+      "eta": "2026-12-21T01:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -119,7 +117,7 @@
     {
       "schedule_name": "XIAMEN EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-21T20:00",
+      "eta": "2026-12-22T09:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -130,7 +128,7 @@
     {
       "schedule_name": "ONE MAGDALENA",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-23T10:00",
+      "eta": "2026-12-23T15:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -152,7 +150,7 @@
     {
       "schedule_name": "CAPE PIONEER",
       "schedule_status": "EN VIAJE",
-      "eta": "2026-12-30T20:00",
+      "eta": "2026-12-30T19:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -163,7 +161,7 @@
     {
       "schedule_name": "CAPE ARTEMISIO",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-02T20:00",
+      "eta": "2027-01-02T17:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -227,9 +225,9 @@
       "position": null
     },
     {
-      "schedule_name": "MSC SHUBA B",
+      "schedule_name": "MSC SAMIA",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-19T20:00",
+      "eta": "2027-01-22T07:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -238,9 +236,9 @@
       "position": null
     },
     {
-      "schedule_name": "MSC SAMIA",
+      "schedule_name": "MSC SHUBA B",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-22T07:00",
+      "eta": "2027-01-26T20:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
