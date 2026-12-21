@@ -1,32 +1,8 @@
 {
-  "updated_at": "2026-12-21T17:16:30.156381+00:00",
+  "updated_at": "2026-12-21T23:37:22.686825+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
-    {
-      "name": "MARIANETTA",
-      "eta": "2026-01-20T00:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "MSC DOMITILLE",
-      "eta": "2026-12-09T01:55",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "SAO PAULO EXPRESS",
-      "eta": "2026-12-09T04:44",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "JAZAN",
-      "eta": "2026-12-11T23:00",
-      "status": "ARRIBADO",
-      "terminal": "EXOLGAN"
-    },
     {
       "name": "LE HAVRE",
       "eta": "2026-12-12T00:00",
@@ -46,38 +22,38 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "MSC LICIA X",
-      "eta": "2026-12-18T07:00",
-      "status": "CANCELADO",
-      "terminal": "EXOLGAN"
-    },
-    {
       "name": "SANTA CATARINA EXPRESS",
       "eta": "2026-12-18T20:00",
-      "status": "EN VIAJE",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC DAKAR X",
-      "eta": "2026-12-21T01:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "ONE MAGDALENA",
-      "eta": "2026-12-24T04:00",
+      "eta": "2026-12-21T21:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "XIAMEN EXPRESS",
-      "eta": "2026-12-27T05:00",
+      "eta": "2026-12-25T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "ONE MAGDALENA",
+      "eta": "2026-12-27T01:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "CAPE ARTEMISIO",
-      "eta": "2026-12-30T00:00",
+      "eta": "2026-12-28T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
+      "name": "CAPE KORTIA",
+      "eta": "2026-12-30T12:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -88,14 +64,14 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "CAPE KORTIA",
-      "eta": "2027-01-01T20:00",
+      "name": "BREMERHAVEN EXPRESS",
+      "eta": "2027-01-05T03:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
-      "name": "BREMERHAVEN EXPRESS",
-      "eta": "2027-01-04T15:00",
+      "name": "SEASPAN BELIEF",
+      "eta": "2027-01-06T12:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -118,14 +94,20 @@
       "terminal": "EXOLGAN"
     },
     {
+      "name": "MARIANETTA",
+      "eta": "2027-01-19T03:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "MSC SAMIA",
-      "eta": "2027-01-21T00:00",
+      "eta": "2027-01-22T07:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC SHUBA B",
-      "eta": "2027-01-24T00:00",
+      "eta": "2027-01-26T20:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     }
@@ -2102,6 +2084,106 @@
       "ship": "MSC MIGSAN",
       "type": "ausente_de_lista",
       "before": "2026-12-06T19:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "SANTA CATARINA EXPRESS",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MSC DAKAR X",
+      "type": "eta",
+      "before": "2026-12-21T01:00",
+      "after": "2026-12-21T21:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "XIAMEN EXPRESS",
+      "type": "eta",
+      "before": "2026-12-27T05:00",
+      "after": "2026-12-25T20:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "ONE MAGDALENA",
+      "type": "eta",
+      "before": "2026-12-24T04:00",
+      "after": "2026-12-27T01:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "CAPE ARTEMISIO",
+      "type": "eta",
+      "before": "2026-12-30T00:00",
+      "after": "2026-12-28T20:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "eta",
+      "before": "2027-01-01T20:00",
+      "after": "2026-12-30T12:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "BREMERHAVEN EXPRESS",
+      "type": "eta",
+      "before": "2027-01-04T15:00",
+      "after": "2027-01-05T03:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "SEASPAN BELIEF",
+      "type": "nuevo",
+      "eta": "2027-01-06T12:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MARIANETTA",
+      "type": "eta",
+      "before": "2026-01-20T00:00",
+      "after": "2027-01-19T03:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MSC SAMIA",
+      "type": "eta",
+      "before": "2027-01-21T00:00",
+      "after": "2027-01-22T07:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MSC SHUBA B",
+      "type": "eta",
+      "before": "2027-01-24T00:00",
+      "after": "2027-01-26T20:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MSC DOMITILLE",
+      "type": "ausente_de_lista",
+      "before": "2026-12-09T01:55"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "SAO PAULO EXPRESS",
+      "type": "ausente_de_lista",
+      "before": "2026-12-09T04:44"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "JAZAN",
+      "type": "ausente_de_lista",
+      "before": "2026-12-11T23:00"
+    },
+    {
+      "at": "2026-12-21T23:37:22.686825+00:00",
+      "ship": "MSC LICIA X",
+      "type": "ausente_de_lista",
+      "before": "2026-12-18T07:00"
     }
   ]
 }
