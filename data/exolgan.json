@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-22T18:07:29.680672+00:00",
+  "updated_at": "2026-12-22T22:57:59.697794+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
@@ -29,31 +29,25 @@
     },
     {
       "name": "MSC DAKAR X",
-      "eta": "2026-12-21T21:00",
+      "eta": "2026-12-22T06:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "XIAMEN EXPRESS",
-      "eta": "2026-12-25T20:00",
+      "eta": "2026-12-26T20:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "ONE MAGDALENA",
-      "eta": "2026-12-27T01:00",
+      "eta": "2026-12-28T01:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "CAPE ARTEMISIO",
-      "eta": "2026-12-28T20:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
-      "name": "CAPE KORTIA",
-      "eta": "2026-12-30T12:00",
+      "eta": "2026-12-29T23:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -64,14 +58,20 @@
       "terminal": "EXOLGAN"
     },
     {
+      "name": "CAPE KORTIA",
+      "eta": "2027-01-01T20:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "BREMERHAVEN EXPRESS",
-      "eta": "2027-01-05T03:00",
+      "eta": "2027-01-05T19:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "SEASPAN BELIEF",
-      "eta": "2027-01-06T12:00",
+      "eta": "2027-01-07T05:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -2184,6 +2184,55 @@
       "ship": "MSC LICIA X",
       "type": "ausente_de_lista",
       "before": "2026-12-18T07:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "MSC DAKAR X",
+      "type": "eta",
+      "before": "2026-12-21T21:00",
+      "after": "2026-12-22T06:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "XIAMEN EXPRESS",
+      "type": "eta",
+      "before": "2026-12-25T20:00",
+      "after": "2026-12-26T20:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "ONE MAGDALENA",
+      "type": "eta",
+      "before": "2026-12-27T01:00",
+      "after": "2026-12-28T01:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "CAPE ARTEMISIO",
+      "type": "eta",
+      "before": "2026-12-28T20:00",
+      "after": "2026-12-29T23:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "eta",
+      "before": "2026-12-30T12:00",
+      "after": "2027-01-01T20:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "BREMERHAVEN EXPRESS",
+      "type": "eta",
+      "before": "2027-01-05T03:00",
+      "after": "2027-01-05T19:00"
+    },
+    {
+      "at": "2026-12-22T22:57:59.697794+00:00",
+      "ship": "SEASPAN BELIEF",
+      "type": "eta",
+      "before": "2027-01-06T12:00",
+      "after": "2027-01-07T05:00"
     }
   ]
 }
