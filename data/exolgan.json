@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-23T09:49:44.076119+00:00",
+  "updated_at": "2026-12-23T16:54:14.104289+00:00",
   "source": "https://transcargoarg.com/",
   "timezone": "America/Argentina/Buenos_Aires",
   "vessels": [
@@ -30,12 +30,12 @@
     {
       "name": "MSC DAKAR X",
       "eta": "2026-12-22T06:00",
-      "status": "EN VIAJE",
+      "status": "ARRIBADO",
       "terminal": "EXOLGAN"
     },
     {
       "name": "XIAMEN EXPRESS",
-      "eta": "2026-12-26T20:00",
+      "eta": "2026-12-27T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -46,20 +46,20 @@
       "terminal": "EXOLGAN"
     },
     {
-      "name": "CAPE ARTEMISIO",
-      "eta": "2026-12-29T23:00",
-      "status": "EN VIAJE",
-      "terminal": "EXOLGAN"
-    },
-    {
       "name": "CAPE PIONEER",
       "eta": "2026-12-30T19:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
+      "name": "CAPE ARTEMISIO",
+      "eta": "2027-01-01T00:00",
+      "status": "EN VIAJE",
+      "terminal": "EXOLGAN"
+    },
+    {
       "name": "CAPE KORTIA",
-      "eta": "2027-01-01T20:00",
+      "eta": "2027-01-03T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -83,13 +83,13 @@
     },
     {
       "name": "MSC RAYSHMI",
-      "eta": "2027-01-08T19:00",
+      "eta": "2027-01-11T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
     {
       "name": "MSC SHREYA B",
-      "eta": "2027-01-13T07:00",
+      "eta": "2027-01-12T00:00",
       "status": "EN VIAJE",
       "terminal": "EXOLGAN"
     },
@@ -2233,6 +2233,48 @@
       "type": "eta",
       "before": "2027-01-06T12:00",
       "after": "2027-01-07T05:00"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "MSC DAKAR X",
+      "type": "estado",
+      "before": "EN VIAJE",
+      "after": "ARRIBADO"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "XIAMEN EXPRESS",
+      "type": "eta",
+      "before": "2026-12-26T20:00",
+      "after": "2026-12-27T00:00"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "CAPE ARTEMISIO",
+      "type": "eta",
+      "before": "2026-12-29T23:00",
+      "after": "2027-01-01T00:00"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "CAPE KORTIA",
+      "type": "eta",
+      "before": "2027-01-01T20:00",
+      "after": "2027-01-03T00:00"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "MSC RAYSHMI",
+      "type": "eta",
+      "before": "2027-01-08T19:00",
+      "after": "2027-01-11T00:00"
+    },
+    {
+      "at": "2026-12-23T16:54:14.104289+00:00",
+      "ship": "MSC SHREYA B",
+      "type": "eta",
+      "before": "2027-01-13T07:00",
+      "after": "2027-01-12T00:00"
     }
   ]
 }
