@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-29T09:59:11.589503+00:00",
+  "updated_at": "2026-12-29T22:53:01.826485+00:00",
   "source": "AISStream",
   "area": "Dock Sud / Río de la Plata",
   "timezone": "America/Argentina/Buenos_Aires",
@@ -18,7 +18,7 @@
     {
       "schedule_name": "SANTA CATARINA EXPRESS",
       "schedule_status": "ARRIBADO",
-      "eta": "2026-12-16T14:00",
+      "eta": "2026-12-18T23:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -50,8 +50,8 @@
     },
     {
       "schedule_name": "ONE MAGDALENA",
-      "schedule_status": "EN VIAJE",
-      "eta": "2026-12-28T18:00",
+      "schedule_status": "ARRIBADO",
+      "eta": "2026-12-28T21:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -73,7 +73,7 @@
     {
       "schedule_name": "CAPE KORTIA",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-01T20:00",
+      "eta": "2026-12-30T22:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -84,7 +84,7 @@
     {
       "schedule_name": "CAPE ARTEMISIO",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-03T02:00",
+      "eta": "2027-01-05T00:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -95,7 +95,7 @@
     {
       "schedule_name": "BREMERHAVEN EXPRESS",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-05T01:00",
+      "eta": "2027-01-07T00:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
@@ -117,7 +117,7 @@
     {
       "schedule_name": "SEASPAN BELIEF",
       "schedule_status": "EN VIAJE",
-      "eta": "2027-01-07T15:00",
+      "eta": "2027-01-09T00:00",
       "mmsi": "",
       "imo": "",
       "identity_status": "mmsi_pending",
